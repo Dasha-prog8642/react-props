@@ -1,4 +1,4 @@
-// src/components/Main/Main.jsx
+
 import Card from '../Card/Card';
 import './Main.css';
 
